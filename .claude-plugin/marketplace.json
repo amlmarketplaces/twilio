@@ -1,0 +1,86 @@
+{
+  "name": "twilio",
+  "owner": {
+    "name": "Twilio"
+  },
+  "description": "Claude Code marketplace federating every @amlplugins/twilio-* plugin under a single marketplace source.",
+  "plugins": [
+    {
+      "name": "twilio-conversations",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/amlplugins/twilio-conversations.git"
+      }
+    },
+    {
+      "name": "twilio-flex",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/amlplugins/twilio-flex.git"
+      }
+    },
+    {
+      "name": "twilio-lookup",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/amlplugins/twilio-lookup.git"
+      }
+    },
+    {
+      "name": "twilio-messaging",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/amlplugins/twilio-messaging.git"
+      }
+    },
+    {
+      "name": "twilio-notify",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/amlplugins/twilio-notify.git"
+      }
+    },
+    {
+      "name": "twilio-studio",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/amlplugins/twilio-studio.git"
+      }
+    },
+    {
+      "name": "twilio-sync",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/amlplugins/twilio-sync.git"
+      }
+    },
+    {
+      "name": "twilio-taskrouter",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/amlplugins/twilio-taskrouter.git"
+      }
+    },
+    {
+      "name": "twilio-verify",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/amlplugins/twilio-verify.git"
+      }
+    },
+    {
+      "name": "twilio-video",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/amlplugins/twilio-video.git"
+      }
+    },
+    {
+      "name": "twilio-voice",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/amlplugins/twilio-voice.git"
+      }
+    }
+  ]
+}
